@@ -1,0 +1,20 @@
+{
+  "name": "ইফতার ফাইন্ডার ময়মনসিংহ",
+  "short_name": "ইফতার ফাইন্ডার",
+  "description": "আজ কোথায় ইফতার দেওয়া হচ্ছে দেখুন",
+  "start_url": "/",
+  "display": "standalone",
+  "background_color": "#f8fafc",
+  "theme_color": "#059669",
+  "orientation": "portrait",
+  "icons": [
+    {
+      "src": "/favicon.svg",
+      "sizes": "any",
+      "type": "image/svg+xml"
+    }
+  ],
+  "lang": "bn",
+  "dir": "ltr",
+  "categories": ["lifestyle", "social"]
+}
